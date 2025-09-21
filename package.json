@@ -8,7 +8,8 @@
     "build": "vitepress build",
     "preview": "vitepress preview",
     "preinstall": "npx only-allow pnpm",
-    "type": "vue-tsc --noEmit"
+    "type": "vue-tsc --noEmit",
+    "test": "node scripts/test-team-data.js"
   },
   "dependencies": {
     "@vue/repl": "^4.4.2",

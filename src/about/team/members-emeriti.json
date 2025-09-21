@@ -50,16 +50,6 @@
     "reposPersonal": ["vue-enterprise-boilerplate"]
   },
   {
-    "name": "Blake Newman",
-    "title": "Performance Specializer & Code Deleter",
-    "location": "London, UK",
-    "languages": ["English"],
-    "socials": {
-      "github": "blake-newman",
-      "twitter": "blakenewman"
-    }
-  },
-  {
     "name": "kingwl",
     "title": "Software Development Engineer",
     "company": "Chaitin",
